@@ -52,6 +52,6 @@ Jika pemuat ELF tidak menyediakan halaman unggah, gunakan pilihan A.
 
 ## Verifikasi file dan kredit
 
-[SHA-256 untuk memeriksa hasil unduhan](./SHA256SUMS.txt)
+[SHA-256 untuk memeriksa hasil unduhan](https://raw.githubusercontent.com/amarigan/GlitchStation-ID-PS5/37af890ce04a9b3f725b29f1401a194e170ac511/SHA256SUMS.txt)
 
 GlitchStation adalah karya pengembang aslinya. Terjemahan Indonesia **🇮🇩 by amarig**. Proyek independen ini tidak menyertakan file game.
