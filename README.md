@@ -2,11 +2,16 @@
 
 **Terjemahan oleh amarig · APK Android v1.0 · Versi uji**
 
-[**Unduh APK GlitchStation ID v1**](https://raw.githubusercontent.com/amarigan/GlitchStation-ID-PS5/main/GlitchStation-ID-v1.apk) · [Cek SHA-256 APK](./SHA256SUMS.txt)
+## Unduh kedua file di HP
+
+1. [**Unduh APK GlitchStation ID v1**](https://raw.githubusercontent.com/amarigan/GlitchStation-ID-PS5/main/GlitchStation-ID-v1.apk)
+2. [**Unduh ELF asli GlitchStation 05e manual**](https://raw.githubusercontent.com/amarigan/GlitchStation-ID-PS5/main/GlitchStation_05e.elf)
+
+Pasang APK di HP, lalu buka aplikasinya dan pilih file ELF yang baru diunduh. Kedua file bisa langsung digunakan tanpa ekstrak ZIP.
 
 APK ini menerjemahkan 167 teks menu dan petunjuk GlitchStation 05e untuk GTA VI Story Mode. Sebagian teks masih dalam bahasa Inggris. Bahasa PS5, dialog, dan subtitle game tetap seperti semula.
 
-> **Siapkan dua file sebelum mulai.** Unduh APK di atas dan siapkan `GlitchStation_05e.elf` dari paket asli yang kamu miliki. APK tidak mengunduh ELF. Tautan resmi untuk versi 05e yang cocok belum terverifikasi.
+ELF ini adalah salinan dari koleksi amarig yang cocok dengan APK. Sumber rilis resmi 05e belum terverifikasi. [Cek SHA-256 kedua file](./SHA256SUMS.txt).
 
 ## 1. Siapkan bahan
 
@@ -82,4 +87,4 @@ APK memeriksa SHA-256 secara otomatis. Jika ingin mencocokkan file secara manual
 
 Pemrosesan file sudah diuji secara lokal. Instalasi di HP dan pengoperasian di PS5 belum diuji langsung oleh pembuat terjemahan.
 
-GlitchStation adalah karya pengembang aslinya. APK penerjemah dan terjemahan Indonesia oleh **amarig**. Proyek independen ini hanya membagikan APK, panduan, dan checksum. ELF asli serta file game tidak disertakan.
+GlitchStation adalah karya pengembang aslinya. APK penerjemah dan terjemahan Indonesia oleh **amarig**. Proyek ini independen dan tidak menyertakan file game.
