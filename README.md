@@ -7,15 +7,16 @@
 Terjemahan sudah ada di ELF. Tidak perlu APK, DLL Homestead, atau VIModLoader. Ada 167 teks menu dan petunjuk yang diterjemahkan. Sebagian label masih berbahasa Inggris. Bahasa PS5, dialog, dan subtitle GTA VI tetap seperti semula.
 
 > **Urutan setiap kali PS5 dinyalakan dari kondisi mati**
-> Cek HEN → tunggu autoload selesai → cek Kstuff bila diperlukan → buka Payload Manager → jalankan ELF Indonesia sekali → langsung buka GTA VI → masuk Story Mode.
+> HEN → tunggu autoload → cek Kstuff → pastikan PS5Debug-NG aktif → jalankan GlitchStation Indonesia → buka GTA VI → masuk Story Mode.
 
-**PS5Debug wajib?** Belum ada bukti bahwa GlitchStation 05e memerlukan PS5Debug terpisah. Untuk percobaan pertama, lewati PS5Debug dan CheatRunner. Jika PS5Debug sudah aktif untuk aplikasi lain, jangan menjalankannya lagi.
+**PS5Debug-NG wajib aktif untuk konfigurasi yang dipakai dalam panduan ini.** Kebutuhan pada konfigurasi lain belum terverifikasi. Jika sudah aktif lewat autoload, cukup cek statusnya.
 
 ## 1. Periksa PS5 dan bahan
 
 - **HEN dan firmware.** Lihat versi sistem di **Settings → System → System Software → Console Information**. Panduan ini dimulai dari PS5 yang sudah disiapkan untuk menjalankan homebrew dan file ELF. Jika belum pernah memasang HEN, berhenti di sini. ELF terjemahan ini tidak memasang HEN.
 - **Firmware 14.40.** Dukungan GlitchStation 05e pada versi ini belum terverifikasi. Jika sudah memakai Kstuff yang sesuai dengan konsol, pertahankan versi yang berfungsi. Jangan mengganti firmware atau Kstuff hanya untuk mencoba terjemahan ini.
 - **GTA VI.** Pastikan Story Mode dapat dibuka tanpa GlitchStation. Di beranda PS5, sorot game lalu tekan **Options → Information** untuk mencatat versi game. Cadangkan data simpanan sebelum mencoba dan tutup game sepenuhnya lewat **Options → Close Game**.
+- **[Unduh PS5Debug-NG dari halaman resmi Pharaoh2k](https://github.com/Pharaoh2k/ps5debug-NG/releases)**. Baca catatan versi lalu pilih file `.elf` di bagian **Assets** yang sesuai dengan sistemmu. Jika sudah punya versi yang berfungsi, gunakan yang ada.
 - **[Payload Manager](https://github.com/itsPLK/ps5-payload-manager/releases)** untuk memilih dan menjalankan ELF. Jika sudah bisa dibuka, gunakan yang ada. Nama menu di bawah mengacu pada [v0.6.7](https://github.com/itsPLK/ps5-payload-manager/releases/tag/v0.6.7).
 - **[GlitchStation_05e_ID.elf](https://raw.githubusercontent.com/amarigan/GlitchStation-ID-PS5/main/GlitchStation_05e_ID.elf)** adalah satu-satunya file terjemahan yang perlu diunduh. Di Samsung, buka **File Saya → Unduhan**. Simpan juga salinan versi lama di luar folder aktif jika ingin kembali nanti.
 
@@ -25,9 +26,10 @@ Versi ini sudah diperiksa secara lokal, tetapi belum diuji langsung di PS5. Guna
 
 1. **Cek HEN.** Jika memakai HEN yang perlu diaktifkan kembali setelah konsol mati atau restart, gunakan cara yang sudah terpasang di konsol. Tunggu pemberitahuan berhasil. Jika sudah aktif, lewati langkah ini.
 2. **Tunggu autoload selesai.** Autoload menjalankan daftar aplikasi secara otomatis. Jika Kstuff atau Payload Manager sudah berhasil dimuat, jangan menjalankan salinan kedua. Kalau GlitchStation lama ikut dimuat, nonaktifkan entri GlitchStation lama saja sebelum memulai sesi baru.
-3. **Cek Kstuff.** Sebagian salinan game memerlukannya. Bila game biasanya memakai Kstuff, pastikan prosesnya sudah selesai sebelum membuka game. Jika biasanya game berjalan tanpa Kstuff, coba dulu tanpa menambahkannya. Perhatikan pesan di bagian 5.
+3. **Cek Kstuff.** Pastikan Kstuff yang biasa dipakai di konsol sudah selesai dimuat. Jika sudah aktif lewat autoload, lanjutkan tanpa memuatnya lagi.
 4. **Buka Payload Manager.** Pastikan daftar aplikasi bisa dimuat. Bila ikon ada tetapi halaman menampilkan **Offline**, periksa apakah layanan Payload Manager sudah berjalan di sesi ini. Ikon saja belum menunjukkan bahwa layanan aktif.
-5. **Biarkan GTA VI tertutup.** Pilih satu cara di bawah. Jika ELF Indonesia sudah ada di daftar, langsung pilih file itu di **Launch** dan lanjut ke bagian 4.
+5. **Cek PS5Debug-NG saat GTA VI masih tertutup.** Jika belum aktif, pilih PS5Debug-NG di **Launch** dan tunggu pemberitahuan berhasil. Jika file belum ada, gunakan cara USB atau HP di bagian 3 untuk memasukkannya terlebih dahulu.
+6. **Jalankan GlitchStation Indonesia.** Setelah PS5Debug-NG aktif, pilih ELF Indonesia di **Launch** dan lanjut ke bagian 4. Jika file belum ada, ikuti bagian 3.
 
 ## 3. Masukkan ELF ke Payload Manager
 
@@ -59,7 +61,7 @@ Versi ini sudah diperiksa secara lokal, tetapi belum diuji langsung di PS5. Guna
 - **HP tidak bisa membuka halaman** — cek IP dan port yang tampil sekarang, pastikan Payload Manager aktif dan HP memakai Wi-Fi rumah yang sama.
 - **This copy of the game needs kstuff** atau **no answer from kstuff** — cek status Kstuff dan tunggu pemuatan selesai. Jika sudah aktif, jangan menumpuk salinan kedua. Jika pesan berulang, catat versi game dan Kstuff sebelum mencoba lagi.
 - **Game version … is not supported** — hentikan percobaan dan catat versi GTA VI. Memasang PS5Debug belum terbukti mengatasi ketidakcocokan versi.
-- **Could not gain debugger rights** — pesan ini saja belum membuktikan bahwa PS5Debug harus dipasang. Periksa status sesi HEN dan simpan pesan lengkapnya.
+- **Could not gain debugger rights** — periksa apakah HEN dan PS5Debug-NG sudah aktif pada sesi ini. Jangan memuat dua salinan. Jika pesan tetap muncul, catat pesan lengkap dan versi yang digunakan.
 - **Menu tidak muncul** — pastikan sudah masuk Story Mode, cek petunjuk tombol di layar dan periksa apakah ada menu lama yang ikut berjalan. Jika tersedia lewat pengelola file konsol, baca `/data/glitchstation/loader.log` untuk melihat pesan terakhir.
 - **File tidak muncul saat Scan USB** — cek apakah flashdisk terbaca dan file berada di lokasi yang sama dengan ELF lain yang terdeteksi.
 - **Already running** — GlitchStation sudah berjalan. Jangan kirim lagi. Jika versi lama masih aktif, periksa autoload dan mulai ulang PS5 sebelum mencoba lagi.
